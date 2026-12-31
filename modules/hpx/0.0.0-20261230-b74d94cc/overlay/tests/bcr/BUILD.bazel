@@ -1,0 +1,68 @@
+# Copyright (c) 2026 The STE||AR-Group
+#
+# SPDX-License-Identifier: BSL-1.0
+# Distributed under the Boost Software License, Version 1.0. (See accompanying
+# file LICENSE_1_0.txt or copy at http://www.boost.org/LICENSE_1_0.txt)
+
+load("@rules_cc//cc:cc_test.bzl", "cc_test")
+
+cc_test(
+    name = "header_local_runtime_test",
+    size = "small",
+    srcs = ["header_local_runtime_test.cpp"],
+    deps = ["@hpx//:hpx_core"],
+)
+
+cc_test(
+    name = "datapar_test",
+    size = "small",
+    srcs = ["datapar_test.cpp"],
+    deps = ["@hpx//:hpx_core"],
+)
+
+cc_test(
+    name = "header_full_runtime_test",
+    size = "small",
+    srcs = ["header_full_runtime_test.cpp"],
+    deps = [
+        "@hpx",
+        "@hpx//:hpx_init",
+    ],
+)
+
+cc_test(
+    name = "static_full_runtime_test",
+    size = "small",
+    srcs = ["static_full_runtime_test.cpp"],
+    linkstatic = True,
+    deps = [
+        "@hpx",
+        "@hpx//:hpx_init",
+    ],
+)
+
+cc_test(
+    name = "module_local_runtime_test",
+    size = "small",
+    srcs = ["module_local_runtime_test.cpp"],
+    features = [
+        "cpp_modules",
+    ],
+    tags = ["manual"],
+    deps = ["@hpx//:hpx_core_module"],
+)
+
+cc_test(
+    name = "module_full_runtime_test",
+    size = "small",
+    srcs = ["module_full_runtime_test.cpp"],
+    features = [
+        "cpp_modules",
+    ],
+    tags = ["manual"],
+    deps = [
+        "@hpx//:hpx_core_module",
+        "@hpx//:hpx_full_module",
+        "@hpx//:hpx_init",
+    ],
+)

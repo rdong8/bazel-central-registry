@@ -1,0 +1,24 @@
+{
+    "homepage": "https://hpx.stellar-group.org/",
+    "maintainers": [
+        {
+            "email": "hartmut.kaiser@gmail.com",
+            "github": "hkaiser",
+            "github_user_id": 568063,
+            "name": "Hartmut Kaiser"
+        },
+        {
+            "email": "rdong8@protonmail.com",
+            "github": "rdong8",
+            "github_user_id": 66289396,
+            "name": "Richard Dong"
+        }
+    ],
+    "repository": [
+        "github:TheHPXProject/hpx"
+    ],
+    "versions": [
+        "0.0.0-20261230-b74d94cc"
+    ],
+    "yanked_versions": {}
+}

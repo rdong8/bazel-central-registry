@@ -1,0 +1,25 @@
+{
+    "url": "https://github.com/TheHPXProject/hpx/archive/b74d94ccbf43ab1cfa4adf57c7dbe74f4129c2ca.tar.gz",
+    "integrity": "sha256-G+KULQNgMp6BW8I4NFMyktbFfQ9qEQV7QLgvRJyJhyg=",
+    "strip_prefix": "hpx-b74d94ccbf43ab1cfa4adf57c7dbe74f4129c2ca",
+    "overlay": {
+        ".bazelignore": "sha256-o9UyyEli2DIur9Xez2tfuczzfQsYdbmckqPkTdyk+5o=",
+        "BUILD.bazel": "sha256-t+61J14rTbRbsg0qe6G0ivQSOyUX+IfoCmG9JDXW/YY=",
+        "MODULE.bazel": "sha256-OVVPSI2L95L9PozcAANI4nipIMYsmHC/1SKZTJ2wl1Q=",
+        "bazel/BUILD.bazel": "sha256-koScFJzoSQ/kKT9y66r0a5GbOS8ESmNKfR6JQQRr/do=",
+        "bazel/codegen.bzl": "sha256-gJSOJ61TTZXKnw4g6OqIqiJvhDDpA4EIj2H6YeXBv+U=",
+        "bazel/core_modules.bzl": "sha256-7txuA4T+wCrwkEHN9czySNDJX4zltvnPetaKTSLCAd4=",
+        "bazel/default_defines.bzl": "sha256-HGqlv618EV9L0GSddLBcNzRxtRSWTmw5m051nw4WRdA=",
+        "bazel/full_modules.bzl": "sha256-FYR4FcRa8sLWsqSw3Q9fkQtcL7Fxi1YVwgOiZAvUaVY=",
+        "bazel/standard_headers.bzl": "sha256-v3KK9yDfK3bwNR18VHkGbEwILHDdwxAPzFk3v42UAzY=",
+        "tests/bazel/BUILD.bazel": "sha256-XVw1B7vHF0on8823600cj09ZCLKEIzjG5A1oRUUHF1U=",
+        "tests/bcr/BUILD.bazel": "sha256-epoUqNwDb9nyLvUJfnDYTV+e6ddsUmnHS0XIERGyzBk=",
+        "tests/bcr/MODULE.bazel": "sha256-FzpI2zCipBwcanSXv6/TnJE970JqxCSFPRWPAfLpmfY=",
+        "tests/bcr/datapar_test.cpp": "sha256-xuHEMc+CBX+laT6R8D2sYjBox3OrPe1BXj2+MQ1u7Ws=",
+        "tests/bcr/header_full_runtime_test.cpp": "sha256-PJMtteMO4V8d2REqPXSBJjO/PMTInufZOXFfG1BPqcw=",
+        "tests/bcr/header_local_runtime_test.cpp": "sha256-5lJh2eHuhQf7ODQMg1xNXuKkURpWfR2zd5QU+qkDWCI=",
+        "tests/bcr/module_full_runtime_test.cpp": "sha256-FT/CnQx+FxoSPs9fOcItvr5jRyXivIzSz0yNVBvXuZg=",
+        "tests/bcr/module_local_runtime_test.cpp": "sha256-rsFFT+lw5bTAfHwmxFEkPx+vLrHTZK3gf9aOH3Huv84=",
+        "tests/bcr/static_full_runtime_test.cpp": "sha256-5r3NY40v1UJTyHrYw27uB4wHXOpes2BqtAdwq9shm40="
+    }
+}
